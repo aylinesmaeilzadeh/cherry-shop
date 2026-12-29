@@ -1,0 +1,36 @@
+body {
+    background-color: #fff5f6;
+    color: #4a1725;
+    font-family: Tahoma;
+    text-align: center;
+    direction: rtl;
+}
+h1 {
+    background-color: #800020;
+    color: white;
+    text-shadow: 2px 2px #333;
+}
+h2 {
+    color: #800020;
+}
+a {
+    color: #800020;
+    text-decoration: none;
+}
+ul {
+    background-color: #f2cbd3;
+}
+li {
+    display: inline;
+    margin: 15px;
+}
+#products {
+    background-color: white;
+    color: #800020;
+    text-align: center;
+}
+img {
+    border: 3px solid #f2cbd3;
+    border-radius: 10px;
+    margin: 10px;
+}
